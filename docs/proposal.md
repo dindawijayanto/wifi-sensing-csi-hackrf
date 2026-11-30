@@ -54,11 +54,14 @@ Leave-one-session-out: ambang (CSI dan RSSI, cara yang sama) dipilih hanya dari 
 
 ## 7. Tanggapan atas kritik kelompok lain
 
-| Kritik/saran | Tanggapan dan bagian yang diubah |
+| Kritik/Saran | Tanggapan dan bagian yang diubah |
 |---|---|
-| **[ISI kritik 1]** | |
-| **[ISI kritik 2]** | |
-| **[ISI saran]** | |
+| **Kritik 1: Evaluasi belum menguji tiga kondisi secara langsung.** | Menambahkan evaluasi tiga kelas **kosong, duduk diam, dan bergerak** menggunakan confusion matrix sebagai evaluasi tambahan. Pengujian biner kosong vs bergerak tetap digunakan untuk mempertahankan target H1/H2, sedangkan hasil tiga kelas digunakan untuk menjawab pertanyaan riset utama. |
+| **Kritik 2: RSSI digunakan untuk pemisahan paket sekaligus sebagai variabel pembanding.** | Prosedur pemisahan pemancar diperjelas dengan menggunakan **CFO sebagai filter utama**, sementara RSSI tidak dijadikan dasar utama pemilihan paket. RSSI tetap digunakan sebagai variabel pembanding pada tahap evaluasi. Stabilitas filter diperiksa pada seluruh skenario. |
+| **Saran: Perluasan subjek.** | Eksperimen akan diupayakan menggunakan **P2 dan P3** sebagai subjek tambahan. Jika data mencukupi, evaluasi diperluas dengan **leave-one-person-out**. Jika tidak, hasil akan dinyatakan terbatas pada subjek yang tersedia. |
+| **Saran: Durasi sesi minimal 30 detik.** | Sesi dengan durasi kurang dari 30 detik akan **diulang atau dikeluarkan dari evaluasi utama**, sehingga dataset final memenuhi ketentuan Case A. |
+| **Saran: Analisis celah paket.** | Distribusi interval antarpaket dan celah maksimum akan dilaporkan per sesi. Jendela 1 detik hanya digunakan apabila memenuhi jumlah minimum paket, dan persentase jendela valid akan dilaporkan sebagai bagian dari kualitas data. |
+| **Saran: Analisis fitur duduk diam.** | Selain variansi temporal `csi_var_norm`, akan ditambahkan analisis profil rata-rata amplitudo CSI antarsubcarrier untuk melihat apakah kondisi duduk diam memiliki karakteristik yang berbeda dari ruang kosong. |
 
 ## 8. Pembagian tugas anggota
 
